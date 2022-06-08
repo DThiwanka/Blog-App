@@ -4,9 +4,9 @@
   "description": "",
   "main": "dist/index.js",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "ts-node-dev server/index.ts",
-    "build": "tsc"
+    "start": "node init && node dist/index.js",
+    "dev": "node init && ts-node-dev server/index.ts",
+    "build": "node init && tsc"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +21,7 @@
     "jsonwebtoken": "^8.5.1",
     "mongoose": "^6.3.5",
     "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.7.5"
   },
   "devDependencies": {
